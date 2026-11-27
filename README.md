@@ -1,0 +1,1 @@
+# Reconoce_patrones
